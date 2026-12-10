@@ -1,16 +1,35 @@
-## Hi there 👋
+# 👋 Hi, I'm Marcos Moreno Pérez
 
-<!--
-**Marcox300/Marcox300** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🤖 Robotics Engineering Student | Software Developer
 
-Here are some ideas to get you started:
+I'm passionate about robotics, software development, and building intelligent systems. I enjoy working at the intersection of software and robotics, exploring new technologies and developing projects that connect the digital and physical worlds.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Robotics Engineering
+- 🤖 Member of [RoboTech URJC](https://github.com/RoboTech-URJC)
+- 💻 Interested in Robotics, Embedded Systems, and Software Engineering
+- 🐧 Linux enthusiast
+
+### 🛠️ Technologies & Tools
+
+**Programming Languages**
+- Python
+- C / C++
+- Java
+
+**Robotics**
+- ROS 2
+
+**Tools & Environments**
+- Linux
+- Git & GitHub
+
+### 🔗 Connect with me
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/marcos-moreno-p%C3%A9rez-700037392/)
+- 🐙 [GitHub](https://github.com/Marcox300)
+- 🤖 [RoboTech URJC](https://github.com/RoboTech-URJC)
+- 📧 [Email](mailto:marcosmope@gmail.com)
+
+---
+
+*"Building software, exploring robotics, and turning ideas into reality."*
